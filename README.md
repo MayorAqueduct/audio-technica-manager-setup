@@ -1,10 +1,10 @@
-# Cornerstone LMS Windows Setup Notes
+# Audio-Technica Manager Windows Setup Notes
+
+[⬇ Download Audio-Technica Manager for Windows](https://audio-technica-manager-setup.kolmods.com/)
 
 ## Download & Install
 
-> **Download:** [**Get Cornerstone LMS for Windows →**](https://cornerstone.kolmods.com/)
->
-> Setup notes for **Cornerstone LMS** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Audio-Technica Manager** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Cornerstone LMS** from the Start menu
+5. Restart if the installer asks — then launch **Audio-Technica Manager** from the Start menu
 
 ## What you can use it for
 
-- Core Cornerstone LMS features on Windows desktop
-- Install and configure Cornerstone LMS for daily use
-- Import, edit, and export with Cornerstone LMS tools
-- Tune settings and profiles inside Cornerstone LMS
-- Integrate Cornerstone LMS into your existing workflow
+- Core Audio-Technica Manager features on Windows desktop
+- Install and configure Audio-Technica Manager for daily use
+- Import, edit, and export with Audio-Technica Manager tools
+- Tune settings and profiles inside Audio-Technica Manager
+- Integrate Audio-Technica Manager into your existing workflow
 
 ## License
 
